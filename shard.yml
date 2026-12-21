@@ -1,0 +1,10 @@
+name: ara3263
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Basketry Technique Coach — builds a timed step-by-step session plan for basketry practice, with rest blocks (ARA 3263, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3263:
+    main: src/main.cr
